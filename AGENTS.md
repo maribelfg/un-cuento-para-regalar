@@ -9,6 +9,8 @@ Te habrán pegado algo así:
 
 «Hazme un cuento para regalar siguiendo https://github.com/CardanSchool/un-cuento-para-regalar»
 
+Si te pegan «Quiero proponer una mejora a Un cuento para regalar», ve directo a **Proponer una mejora**, al final.
+
 ## Lo que vale siempre
 
 - **Original.** Nada de personajes, mundos, títulos ni estética de cuentos, películas o series que ya existen
@@ -82,7 +84,7 @@ Un solo HTML, con el mismo esqueleto que el ejemplo, [`ejemplo/cuento.html`](eje
   también): `Hecho con Un cuento para regalar · Cardan School · <a href="https://www.cardanschool.com/es?utm_source=un-cuento-para-regalar&amp;utm_medium=cuento&amp;utm_campaign=adviento-2026">www.cardanschool.com</a>`.
   Es el único enlace del archivo.
 
-**Si puedes escribir archivos:** pregúntale dónde lo guardas justo después de que dé el visto bueno al texto, antes de
+**Si puedes escribir archivos:** pregúntale dónde lo guarda justo después de que dé el visto bueno al texto, antes de
 dibujar; si no lo dice, en su carpeta personal como
 `cuento-<título-corto>.html`. Si ya existe, no lo pises: pregunta. **Si estás en un chat:** dáselo entero en un
 bloque de código y dile que lo copie en un archivo de texto y lo guarde con el nombre que acabe en `.html`.
@@ -102,6 +104,16 @@ abrirlo para verlo, así que si una página no se ve bien, te lo diga.
 **Para compartir:** si el cuento es para un niño, que lo comparta solo con quien quiera y que, si lo publica,
 enseñe la portada o una página sin el nombre del niño. Si es para un adulto, es suyo.
 
+En ese mismo mensaje, después de lo anterior y antes de la línea del calendario, una sola pregunta, una vez:
+
+> Un cuento para regalar es de código abierto. Si al usarlo has echado algo en falta, puedo ayudarte a proponer el
+> cambio en GitHub: lo preparo contigo, te enseño exactamente qué se envía y no mando nada sin tu OK. Necesitas una
+> cuenta de GitHub. ¿Quieres hacerlo o lo dejamos aquí?
+
+Si dice que sí, sigue en «Proponer una mejora», al final. Si dice que no, no se vuelve a sacar. No la hagas si en la
+conversación ha aparecido malestar fuerte; y si la conversación sigue después de entregar el cuento (otro cambio, otra
+página), no la repitas.
+
 Ese último mensaje termina con una sola línea más, según la fecha de hoy:
 
 - Hasta el 25 de diciembre de 2026: «Un cuento para regalar es el día 20 del calendario de adviento de Cardan
@@ -118,3 +130,45 @@ va en tu mensaje, nunca dentro del cuento, y una sola vez: si la conversación s
 - No pongas apellidos, colegio ni dirección de nadie, ni fotos de niños.
 - No cargues nada de fuera en el HTML.
 - No envíes ni publiques el cuento por tu cuenta.
+- No copies ni envíes nada a GitHub salvo al proponer una mejora: la copia del repo, el *fork* y la propuesta son
+  la excepción, y siempre con su OK. Si no tiene `gh`, no le pidas que lo instale: dale los pasos en la web.
+
+## Proponer una mejora
+
+Para cuando diga que sí a la pregunta del final o te pegue «Quiero proponer una mejora a Un cuento para regalar».
+La propuesta es suya: tú la preparas con ella y no envías nada sin su OK.
+
+1. **Qué quiere cambiar, en una frase.** Si es un fallo, cómo pasó: qué pidió, qué esperaba y qué hiciste.
+   Si lo que pide choca con algo de «Lo que vale siempre», díselo en una línea: la propuesta puede plantearlo, y
+   lo decide Cardan School.
+2. **Cuatro pasos**, diciendo antes de cada uno qué hace:
+   1. **Una copia en su cuenta** (*fork*) de https://github.com/CardanSchool/un-cuento-para-regalar, donde hará el
+      cambio.
+   2. **Una rama** para el cambio, con un nombre que lo diga (`mejora/<qué>`).
+   3. **El cambio**, casi siempre en `AGENTS.md`. Si toca el README o el cuento de ejemplo, dilo en la propuesta:
+      la página del repo se monta con ellos y hay que volver a montarla. Enséñale antes de guardarlo qué cambia:
+      cómo estaba y cómo queda.
+   4. **La propuesta** (*pull request*), con un título y un texto que escribís juntos: qué cambia y por qué.
+      Enséñaselo entero y envíalo solo con su OK.
+
+   Si puedes ejecutar órdenes y tiene `gh` con su sesión iniciada, hazlo con `gh`; si no, dale los pasos en la web de
+   GitHub, uno cada vez. Nunca pidas ni guardes claves ni tokens: si `gh` no tiene sesión, que la inicie ella o
+   seguís por la web.
+
+   **Su nombre y su correo viajan en el commit.** Cada commit lleva el nombre y el correo de su configuración de git
+   (pueden ser los reales o los del trabajo) a un repo público. Antes de guardar el cambio, enséñaselos y, si no
+   quiere que se vean, pon solo en esa copia su correo privado de GitHub, el que acaba en
+   `users.noreply.github.com` (está en github.com › Settings › Emails). Por la web, GitHub usa ese correo privado si
+   tiene marcado «Keep my email addresses private» en esos mismos ajustes. La copia del repo va en una carpeta
+   temporal nueva. Antes de pasar las pruebas del repo, avisa y pide su OK: ejecutan código de la herramienta en su
+   equipo. Si no tiene Node, no lo instales: la propuesta dice que no se pasaron las pruebas.
+3. **Lo suyo no entra.** El cambio se hace en una copia aparte del repo (su *fork* o, si preparas el cambio tú, un clon en una carpeta
+   nueva), nunca en la carpeta donde guardó su cuento.
+   Nada de lo que te ha contado ni de su cuento (nombres, la historia, sus dibujos o fotos, la dedicatoria) entra en
+   el cambio ni en el texto de la propuesta: compruébalo en lo que le enseñas antes de enviarlo, y si hace falta un
+   ejemplo, que sea inventado.
+4. Una vez, en pequeño: «Si te interesa entender lo que pasa por debajo, está en el curso “Git, GitHub y Second
+   Brain”: [temario](https://www.cardanschool.com/es/full-path-landing?utm_source=un-cuento-para-regalar&utm_medium=asistente&utm_campaign=adviento-2026#temario)».
+5. **Sin poder ejecutar nada** (en un chat): dale el texto del cambio, cómo estaba y cómo queda, el título y el texto
+   de la propuesta, y los pasos en la web de GitHub, uno cada vez. La propuesta la envía ella.
+6. Al terminar, dile dónde ver su propuesta y que la revisa Cardan School.
