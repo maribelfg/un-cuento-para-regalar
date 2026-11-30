@@ -1,0 +1,3 @@
+# Finales de línea LF en todas partes, también en Windows.
+* text=auto eol=lf
+*.png binary

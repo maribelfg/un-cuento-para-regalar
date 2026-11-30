@@ -1,0 +1,29 @@
+{
+  "name": "un-cuento-para-regalar",
+  "version": "0.1.0",
+  "description": "Un cuento corto e ilustrado para alguien a quien quieres, escrito con tu asistente de IA en un solo archivo que se lee y se imprime.",
+  "license": "MIT",
+  "author": "Cardan School",
+  "homepage": "https://github.com/CardanSchool/un-cuento-para-regalar#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CardanSchool/un-cuento-para-regalar.git"
+  },
+  "keywords": [
+    "cuento",
+    "regalo",
+    "svg",
+    "ai-agents",
+    "agents-md",
+    "no-dependencies"
+  ],
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "node --test"
+  }
+}

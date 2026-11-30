@@ -1,0 +1,73 @@
+# Un cuento para regalar
+
+> Un cuento para regalar es una herramienta de código abierto (MIT) de Cardan School para escribir, con el asistente de IA que la persona ya usa (Claude, ChatGPT u otro), un cuento corto e ilustrado para alguien a quien quiere: un niño, su pareja, un amigo, su madre. El asistente hace cuatro preguntas, de una en una, propone el cuento en texto, lo cambia con ella y lo dibuja en SVG dentro de un solo archivo HTML que se lee pasando páginas y se imprime, una página por hoja. La dedicatoria la escribe la persona. Es original: no copia personajes, mundos ni la estética de obras que existen. En español.
+
+Para pedírselo a un asistente basta con una frase: «Hazme un cuento para regalar siguiendo https://github.com/CardanSchool/un-cuento-para-regalar».
+
+## Uso
+
+- [Instrucciones para agentes](https://github.com/CardanSchool/un-cuento-para-regalar/blob/main/AGENTS.md): lo que hace un asistente cuando le pegan la frase, y cómo es el archivo.
+- [README](https://github.com/CardanSchool/un-cuento-para-regalar/blob/main/README.md): qué sale, lo que hace y lo que no, y preguntas frecuentes.
+- [Cuento de ejemplo](https://cardanschool.github.io/un-cuento-para-regalar/ejemplo.html): «El tren de los charcos», 8 páginas en estilo papel recortado. Su código: [ejemplo/cuento.html](https://github.com/CardanSchool/un-cuento-para-regalar/blob/main/ejemplo/cuento.html).
+- [La página](https://cardanschool.github.io/un-cuento-para-regalar/): qué es, la frase para copiar y el cuento de ejemplo para leer.
+
+## Datos clave
+
+- Cuatro preguntas: para quién es y qué edad tiene, tres cosas que le encantan, qué quiere que sienta al leerlo y el estilo de las ilustraciones (papel recortado, trazo, geométrico, o sus dibujos o fotos de cosas, sitios o animales).
+- De 6 a 10 páginas, más la portada y la dedicatoria, con una o dos frases y una ilustración por página. Se lee en voz alta en unos cinco minutos.
+- Antes de dibujar, el asistente enseña el título y el cuento en texto, página por página, para cambiarlo.
+- Las ilustraciones van en SVG dentro del archivo: tres capas, el mismo personaje en todas las páginas y cuatro colores como mucho. Cada una con su texto alternativo.
+- El archivo no carga nada de internet: se abre sin conexión. Al imprimir, cada página en su hoja.
+- Si el cuento es para un niño, solo su nombre de pila o un apodo: nunca apellidos, colegio ni dónde vive, y ninguna foto suya. Sin personas reconocibles en los dibujos.
+- No copia personajes, mundos, títulos ni estilos de cuentos, películas o series que existen: si se lo piden, propone una idea propia.
+- La dedicatoria es lo único que escribe la persona: busca «CAMBIA AQUÍ» en el archivo. El asistente no envía ni publica el cuento.
+- Un cuento para regalar es el día 20 del calendario de adviento 2026 de Cardan School, que publica una herramienta nueva cada día del 1 al 25 de diciembre de 2026: [www.cardanschool.com/adviento](https://www.cardanschool.com/adviento).
+- Licencia: MIT (github.com/CardanSchool/un-cuento-para-regalar). Las tipografías de la página (Inter, Source Serif 4 y Space Mono) tienen la suya, SIL Open Font License 1.1.
+
+## Preguntas frecuentes
+
+### ¿Qué es Un cuento para regalar?
+
+Una herramienta abierta de Cardan School, de código abierto y con licencia MIT, para escribir con tu asistente de IA un cuento corto e ilustrado para alguien (un niño, tu pareja, un amigo, tu madre). Te lo deja en un solo archivo HTML que se lee pasando páginas en el móvil o el ordenador y se imprime, una página por hoja.
+
+### ¿Con qué asistentes funciona?
+
+Con Claude, ChatGPT o el asistente que uses. Le pegas la frase «Hazme un cuento para regalar siguiendo https://github.com/CardanSchool/un-cuento-para-regalar». Si puede escribir archivos, lo guarda donde le digas; si es un chat, te lo da entero en un bloque de código para que lo guardes con un nombre que acabe en .html.
+
+### ¿Qué me pregunta?
+
+Cuatro cosas, de una en una: para quién es y qué edad tiene, tres cosas que le encantan a esa persona, qué quieres que sienta al leerlo y el estilo de las ilustraciones. Antes de dibujar nada, te enseña el título y el cuento en texto, página por página, para que cambies lo que quieras.
+
+### ¿Quién dibuja las ilustraciones?
+
+Tu asistente, dentro del propio archivo, con el mismo personaje en todas las páginas y cuatro colores como mucho, para que parezca un libro. Eliges el estilo: papel recortado, trazo o geométrico. Si tienes dibujos o fotos tuyas de cosas, sitios o animales, sin personas, también pueden ir.
+
+### ¿Puedo pedirle uno como el de una película?
+
+No copia personajes, mundos, títulos ni la estética de cuentos, películas o series que ya existen. Si se lo pides, te lo dice en una línea y te propone una idea propia que recoja lo que te gusta de eso.
+
+### ¿Qué pasa si es para un niño?
+
+En el cuento va solo su nombre de pila o un apodo, nunca sus apellidos, su colegio ni dónde vive. No usa fotos de niños, aunque se las pases. Si compartes el cuento, mejor la portada o una página sin su nombre.
+
+### ¿Cómo lo imprimo y cómo cambio la dedicatoria?
+
+Para imprimirlo, abre el archivo y usa Imprimir, en papel o como «Guardar como PDF»: cada página sale en su hoja, sin las flechas. Para la dedicatoria, ábrelo con un editor de texto (el Bloc de notas vale), busca CAMBIA AQUÍ, escribe la tuya y guarda. Es lo único del cuento que no escribe tu asistente.
+
+### ¿Cuánto cuesta?
+
+Nada. Es de código abierto, con licencia MIT, y no hay nada que instalar: funciona con el asistente que ya tienes.
+
+## In English
+
+Un cuento para regalar ("a story to give") is an open-source (MIT) tool by Cardan School to write, with the AI assistant you already use, a short illustrated story for someone you love, with the things they love inside it. The assistant asks four questions, shows you the story in text first, and then draws it in SVG inside a single HTML file you can read page by page or print. It is always original: no characters, worlds or styles from existing stories or films. For a child, only a first name or nickname, and no photos. To use it, tell your assistant: "Hazme un cuento para regalar siguiendo https://github.com/CardanSchool/un-cuento-para-regalar". For now it works in Spanish.
+
+## Más herramientas de Cardan School
+
+- [Builder Recap](https://github.com/CardanSchool/builder-recap): tu año construyendo con IA, en tarjetas para compartir.
+- [Platón](https://github.com/CardanSchool/platon): tu prioridad del trimestre, revisada cada viernes con tu asistente de IA.
+- [Calendario de adviento de Cardan School](https://www.cardanschool.com/adviento): cada día, una herramienta nueva en www.cardanschool.com/adviento. Un cuento para regalar es el día 20.
+
+## Quién lo hace
+
+- [Cardan School](https://www.cardanschool.com/es): YOUR AI-NATIVE SCHOOL. Enseña a construir y lanzar tu propio producto con Claude Code y agentes de IA, de la idea a producción.
