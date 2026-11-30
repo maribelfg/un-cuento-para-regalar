@@ -154,6 +154,14 @@ La propuesta es suya: tú la preparas con ella y no envías nada sin su OK.
    Si puedes ejecutar órdenes y tiene `gh` con su sesión iniciada, hazlo con `gh`; si no, dale los pasos en la web de
    GitHub, uno cada vez. Nunca pidas ni guardes claves ni tokens: si `gh` no tiene sesión, que la inicie ella o
    seguís por la web.
+
+   **Su nombre y su correo viajan en el commit.** Cada commit lleva el nombre y el correo de su configuración de git
+   (pueden ser los reales o los del trabajo) a un repo público. Antes de guardar el cambio, enséñaselos y, si no
+   quiere que se vean, pon solo en esa copia su correo privado de GitHub, el que acaba en
+   `users.noreply.github.com` (está en github.com › Settings › Emails). Por la web, GitHub usa ese correo privado si
+   tiene marcado «Keep my email addresses private» en esos mismos ajustes. La copia del repo va en una carpeta
+   temporal nueva. Antes de pasar las pruebas del repo, avisa y pide su OK: ejecutan código de la herramienta en su
+   equipo. Si no tiene Node, no lo instales: la propuesta dice que no se pasaron las pruebas.
 3. **Lo suyo no entra.** El cambio se hace en una copia aparte del repo (su *fork* o, si preparas el cambio tú, un clon en una carpeta
    nueva), nunca en la carpeta donde guardó su cuento.
    Nada de lo que te ha contado ni de su cuento (nombres, la historia, sus dibujos o fotos, la dedicatoria) entra en
