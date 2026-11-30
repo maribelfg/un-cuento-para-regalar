@@ -15,7 +15,7 @@ const dataSvg = (txt) => `data:image/svg+xml;base64,${Buffer.from(txt).toString(
 
 // La lógica, cargada igual que en la página: una sola fuente para Node y para el navegador.
 export const logica = new Function(`${rd('logica.js')}
-  return { NOMBRE, REPO, PAGINA, EJEMPLO, WEB, WEB_ES, FRASE, ADVIENTO, ADVIENTO_VISIBLE, ADVIENTO_DURANTE, ADVIENTO_DESPUES,
+  return { NOMBRE, REPO, PAGINA, EJEMPLO, WEB, WEB_ES, FRASE, ADVIENTO, ADVIENTO_VISIBLE, TEMARIO, ADVIENTO_DURANTE, ADVIENTO_DESPUES,
     BUILDER_RECAP, PLATON, DIA, UTM_ORIGEN, UTM_CAMPANA, UTM_MEDIOS, conUtm, lineaAdviento };`)();
 const L = logica;
 

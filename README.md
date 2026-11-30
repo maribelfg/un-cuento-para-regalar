@@ -99,6 +99,9 @@ npm test        # sin dependencias ni red; Node 18 o superior
 
 Si cambias `AGENTS.md`, vuelve a probar la frase en un agente de código y en un chat.
 
+¿Has echado algo en falta? Pega en tu asistente «Quiero proponer una mejora a Un cuento para regalar» y te ayuda
+a proponer el cambio. Qué se acepta, en [`CONTRIBUTING.md`](CONTRIBUTING.md).
+
 ## Licencia
 
 Código con licencia [MIT](LICENSE). Hecho por [Cardan School](https://www.cardanschool.com/es?utm_source=un-cuento-para-regalar&utm_medium=readme&utm_campaign=adviento-2026).

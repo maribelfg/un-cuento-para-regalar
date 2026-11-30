@@ -11,7 +11,7 @@ import { buildPage, llmsTxt, jsonLd, logica as L } from '../src/build.mjs';
 const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
 const rd = (f) => fs.readFileSync(path.join(root, f), 'utf8').replace(/\r\n/g, '\n');
 const esWeb = (u) => /^(https?:\/\/)?([\w-]+\.)*cardanschool\.com(?![\w.-])/.test(u);
-const validas = (medios) => medios.flatMap((m) => [L.conUtm(L.WEB_ES, m), L.conUtm(L.ADVIENTO, m)]);
+const validas = (medios) => medios.flatMap((m) => [L.conUtm(L.WEB_ES, m), L.conUtm(L.ADVIENTO, m), L.conUtm(L.TEMARIO, m)]);
 // El pie del cuento, en HTML (en el cuento y, como código, en AGENTS.md): su enlace lleva la marca «cuento».
 const PIE_CUENTO = `Hecho con Un cuento para regalar · Cardan School · <a href="${L.conUtm(L.WEB_ES, 'cuento').replace(/&/g, '&amp;')}">www.cardanschool.com</a>`;
 
@@ -31,6 +31,7 @@ test('conUtm: añade la marca de origen, solo a /es y a /adviento, y solo con un
   assert.equal(L.conUtm(L.WEB_ES, 'readme'), 'https://www.cardanschool.com/es?utm_source=un-cuento-para-regalar&utm_medium=readme&utm_campaign=adviento-2026');
   assert.equal(L.conUtm(L.ADVIENTO, 'asistente'), 'https://www.cardanschool.com/adviento?utm_source=un-cuento-para-regalar&utm_medium=asistente&utm_campaign=adviento-2026');
   assert.deepEqual(L.UTM_MEDIOS, ['readme', 'pagina', 'asistente', 'cuento']);
+  assert.equal(L.conUtm(L.TEMARIO, 'asistente'), 'https://www.cardanschool.com/es/full-path-landing?utm_source=un-cuento-para-regalar&utm_medium=asistente&utm_campaign=adviento-2026#temario');
   assert.equal(L.UTM_ORIGEN, JSON.parse(rd('package.json')).name, 'el origen es el nombre del repo');
   assert.throws(() => L.conUtm(L.WEB_ES, 'correo'), /Medio desconocido/);
   assert.throws(() => L.conUtm(L.WEB, 'readme'), /no con/, 'la raíz acaba en la versión en inglés');
@@ -54,7 +55,7 @@ test('README y AGENTS.md: cada enlace a la web lleva la marca de su sitio, y el 
   assert.deepEqual([...new Set(urls('README.md'))].sort(), [L.conUtm(L.ADVIENTO, 'readme'), L.conUtm(L.WEB_ES, 'readme')]);
   const a = rd('AGENTS.md');
   assert.ok(a.replace(/\s+/g, ' ').includes(`\`${PIE_CUENTO}\``), 'AGENTS.md da el pie del cuento tal cual, con su enlace');
-  assert.deepEqual(urls('AGENTS.md'), [L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.ADVIENTO, 'asistente')]);
+  assert.deepEqual(urls('AGENTS.md'), [L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.TEMARIO, 'asistente')]);
   assert.ok(a.replace(/\s+/g, ' ').includes('El enlace va entero, como está aquí'), 'el asistente no recorta el enlace');
   // El cuento de ejemplo: su único enlace es el del pie
   const c = rd('ejemplo/cuento.html');
