@@ -55,8 +55,8 @@ test('README y AGENTS.md: cada enlace a la web lleva la marca de su sitio, y el 
   assert.deepEqual([...new Set(urls('README.md'))].sort(), [L.conUtm(L.ADVIENTO, 'readme'), L.conUtm(L.WEB_ES, 'readme')]);
   const a = rd('AGENTS.md');
   assert.ok(a.replace(/\s+/g, ' ').includes(`\`${PIE_CUENTO}\``), 'AGENTS.md da el pie del cuento tal cual, con su enlace');
-  assert.deepEqual(urls('AGENTS.md'), [L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.TEMARIO, 'asistente')]);
-  assert.ok(a.replace(/\s+/g, ' ').includes('El enlace va entero, como está aquí'), 'el asistente no recorta el enlace');
+  assert.deepEqual(urls('AGENTS.md'), [L.conUtm(L.TEMARIO, 'asistente'), L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.ADVIENTO, 'asistente'), L.conUtm(L.TEMARIO, 'asistente')]);
+  assert.ok(a.replace(/\s+/g, ' ').includes('Los enlaces van enteros, como están aquí'), 'el asistente no recorta el enlace');
   // El cuento de ejemplo: su único enlace es el del pie
   const c = rd('ejemplo/cuento.html');
   assert.ok(c.includes(PIE_CUENTO));

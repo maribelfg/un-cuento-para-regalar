@@ -13,13 +13,14 @@ const plano = (s) => s.replace(/\n> /g, ' ').replace(/\s+/g, ' ');
 const PREGUNTA = `${L.NOMBRE} es de código abierto. Si al usarlo has echado algo en falta, puedo ayudarte a proponer el cambio en GitHub: lo preparo contigo, te enseño exactamente qué se envía y no mando nada sin tu OK. Necesitas una cuenta de GitHub. ¿Quieres hacerlo o lo dejamos aquí?`;
 const ENTRADA = `Quiero proponer una mejora a ${L.NOMBRE}`;
 
-test('la pregunta está una vez, en el último mensaje, después de entregar y antes de la línea del calendario', () => {
+test('la pregunta está una vez, en el último mensaje, después de entregar y antes de las dos líneas del final', () => {
   const a = plano(rd('AGENTS.md'));
   assert.equal(a.split(PREGUNTA).length - 1, 1, 'la pregunta, tal cual y una sola vez');
   const final = a.indexOf('## 6. Al terminar'), pregunta = a.indexOf(PREGUNTA), linea = a.indexOf('Hasta el 25 de diciembre de 2026: «');
   assert.ok(final > 0 && final < a.indexOf('**Para compartir:**') && a.indexOf('**Para compartir:**') < pregunta, 'después de entregar el cuento');
   assert.ok(pregunta < linea && linea < a.indexOf('## Lo que no debes hacer'), 'antes de la línea del calendario');
-  assert.ok(a.includes('En ese mismo mensaje, después de lo anterior y antes de la línea del calendario'));
+  assert.ok(a.includes('En ese mismo mensaje, después de lo anterior y antes de las dos líneas del final'));
+  assert.ok(pregunta < a.indexOf('Ese último mensaje termina con dos líneas más, en este orden') && a.indexOf('Agentes en Local') < linea, 'primero el temario, luego el día');
   assert.ok(a.includes('Si dice que no, no se vuelve a sacar'));
   assert.ok(a.includes('No la hagas si en la conversación ha aparecido malestar fuerte'));
 });
@@ -43,7 +44,7 @@ test('la sección «Proponer una mejora»: al final, cuatro pasos, sin claves, n
     assert.ok(s.includes(t), `la sección dice «${t}»`);
   }
   assert.ok(s.includes(`[temario](${L.conUtm(L.TEMARIO, 'asistente')})`), 'el temario, con su marca de origen');
-  assert.equal(a.split('full-path-landing').length - 1, 1, 'el curso se nombra una sola vez');
+  assert.equal(a.split('full-path-landing').length - 1, 3, 'el temario: la línea del final (texto y enlace) y la mejora');
   const no = plano(a.slice(a.indexOf('## Lo que no debes hacer'), a.indexOf('## Proponer una mejora')));
   assert.ok(no.includes('la copia del repo, el *fork* y la propuesta son la excepción, y siempre con su OK'));
   assert.ok(no.includes('Si no tiene `gh`, no le pidas que lo instale: dale los pasos en la web'));
